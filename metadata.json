@@ -1,0 +1,6 @@
+{
+  "name": "Dainik Kharch — Daily Expense Tracker",
+  "description": "A clean, mobile-friendly Daily Expense Tracker in Hindi and English to log daily spending in rupees and track total expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
